@@ -34,7 +34,7 @@ ThumbsDown: ThumbsDown is bad rating.
 Request: Details of orders sent by Riders to Drivers. Including status, start, 
 end, price and riderId.
 
-Status: Status includes three types, “0”, “1” and “2”. “0” represents the order has been sent but not accepted
+Status: 
 
 Start: The Location where an order begins with.
 
