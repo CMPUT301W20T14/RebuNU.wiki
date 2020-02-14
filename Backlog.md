@@ -17,7 +17,7 @@
 <tr>
 <td>US 01.01.01</td>
 <td>As a rider, I want to request rides between two locations.</td>
-<td>Rider can post a ride request on the main interface, and origin and destination are required in the pop-up window.</td>
+<td>Riders can post a ride request on the main interface, and origin and destination are required in the pop-up window.</td>
 <td>5</td>
 <td>Low</td>
 <td>Unfinished</td>
@@ -25,7 +25,7 @@
 <tr>
 <td>US 01.02.01</td>
 <td>As a rider, I want to see current request I have open.</td>
-<td>After the ride request is successfully posted, the rider can see the current request in the order interface. If the current order exists, the current order is already open.</td>
+<td>After the ride request is successfully posted, the rider can see the current request in the order interface. If the current order exists, the current order is already open. At the same time, in the main interface, the rider can also see a icon on current position.</td>
 <td>3</td>
 <td>Low</td>
 <td>Unfinished</td>
@@ -41,7 +41,7 @@
 <tr>
 <td>US 01.04.01</td>
 <td>As a rider, I want to cancel requests.</td>
-<td>Rider can click current request in the order interface to see the order information, and ride can cancel this request in the order information window.</td>
+<td>Riders can click current request in the order interface to see the order information, and ride can cancel this request in the order information window.</td>
 <td>3</td>
 <td>Low</td>
 <td>Unfinished</td>
@@ -49,7 +49,7 @@
 <tr>
 <td>US 01.05.01</td>
 <td>As a rider, I want to be able to phone or email the driver who accepted a request.</td>
-<td>After the driver accepts the order, the driver's email and phone number will appear in the order information. Rider can contact by mail or phone by clicking the corresponding information.</td>
+<td>After the driver accepts the order, the driver's email and phone number will appear in the order information. Riders can contact by mail or phone by clicking the corresponding information.</td>
 <td>8</td>
 <td>High</td>
 <td>Unfinished</td>
@@ -65,7 +65,7 @@
 <tr>
 <td>US 01.07.01</td>
 <td>As a rider, I want to confirm the completion of a request and enable payment.</td>
-<td>After an order is completed, the status of the order will change to completed. Rider can click the payment button after confirming the order completion in the order interface.</td>
+<td>After an order is completed, the status of the order will change to completed. Riders can click the payment button after confirming the order completion in the order interface.</td>
 <td>5</td>
 <td>Medium</td>
 <td>Unfinished</td>
@@ -73,7 +73,7 @@
 <tr>
 <td>US 01.08.01</td>
 <td>As a rider, I want to cancel a ride before the rider picks me up.</td>
-<td>Rider can click current request in the order interface to see the order information, and ride can cancel this request in the order information window.</td>
+<td>Rider can click current request in the order interface to see the order information, and rides can cancel this request in the order information window.</td>
 <td>3</td>
 <td>Low</td>
 <td>Unfinished</td>
@@ -89,7 +89,7 @@
 <tr>
 <td>US 1.11.01</td>
 <td>As a rider, I want to rate a driver for his/her service thumbs up or thumbs down.</td>
-<td>After completing the order payment, an evaluation window will pop up, and rider can thumbs up or thumbs down this service in the evaluation window.</td>
+<td>After completing the order payment, an evaluation window will pop up, and riders can thumbs up or thumbs down this service in the evaluation window.</td>
 <td>8</td>
 <td>Medium</td>
 <td>Unfinished</td>
@@ -139,7 +139,7 @@
 <tr>
 <td>US 03.01.01</td>
 <td>As a user, I want a profile with a unique username and my contact information.</td>
-<td></td>
+<td>When the user edits the profile, the system will check whether the currently entered username and phone number already exist in the database. If it already exists, the user will be advised to use another username and phone number.</td>
 <td>3</td>
 <td>Medium</td>
 <td>Unfinished</td>
@@ -147,15 +147,15 @@
 <tr>
 <td>US 03.02.01</td>
 <td>As a user, I want to edit the contact information in my profile.</td>
-<td></td>
-<td>5</td>
-<td>Medium</td>
+<td>Users can click on their avatar to enter the user profile. In the profile interface, the user can edit and change the user information.</td>
+<td>3</td>
+<td>Low</td>
 <td>Unfinished</td>
 </tr>
 <tr>
 <td>US 03.03.01</td>
 <td>As a user, I want to, when a username is presented for a thing, retrieve and show its contact information</td>
-<td></td>
+<td>When a user posts something, the user's personal information will be called from the database. Users can view this information in the corresponding interface.</td>
 <td>5</td>
 <td>High</td>
 <td>Unfinished</td>
@@ -180,7 +180,7 @@
 <tr>
 <td>US 04.01.01</td>
 <td>As a driver, I want to browse and search for open requests by geo-location.</td>
-<td></td>
+<td>When searching for the currently opened requests, the driver will perform a circular range search with the driver's position as the center.</td>
 <td>8</td>
 <td>High</td>
 <td>Unfinished</td>
@@ -205,7 +205,7 @@
 <tr>
 <td>US 05.01.01</td>
 <td>As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.</td>
-<td></td>
+<td>Drivers can accept requests by clicking the rider icon in the main interface. After sending the passenger to the destination, the driver needs to click to complete the order, and the money will be automatically received after the user pays.</td>
 <td>5</td>
 <td>Medium</td>
 <td>Unfinished</td>
@@ -213,7 +213,7 @@
 <tr>
 <td>US 05.02.01</td>
 <td>As a driver, I want to view the current active request.</td>
-<td></td>
+<td>The driver can click the refresh icon on the main interface to get the current active requests.</td>
 <td>3</td>
 <td>Low</td>
 <td>Unfinished</td>
@@ -221,7 +221,7 @@
 <tr>
 <td>US 05.03.01</td>
 <td>As a driver, I want to be notified if my ride offer was accepted.</td>
-<td></td>
+<td>After an order is successfully accepted by driver, the status of the order will change, and the driver will receive a notification of the order acceptance in the notification bar.</td>
 <td>5</td>
 <td>Medium</td>
 <td>Unfinished</td>
@@ -246,7 +246,7 @@
 <tr>
 <td>US 06.01.01</td>
 <td>As an driver, I want to see requests that I already accepted while offline.</td>
-<td></td>
+<td>After the order is accepted, the order status will change. This change will be stored in the database. Therefore, when offline, the driver can still view the currently accepted orders in the order interface.</td>
 <td>5</td>
 <td>Medium</td>
 <td>Unfinished</td>
@@ -254,7 +254,7 @@
 <tr>
 <td>US 06.02.01</td>
 <td>As a rider, I want to see the current request, even if I am offline.</td>
-<td></td>
+<td>After the user posts a request, this information will be stored in the database. When the driver is offline, the current request in the main interface will be called in the database.</td>
 <td>8</td>
 <td>High</td>
 <td>Unfinished</td>
@@ -279,7 +279,7 @@
 <tr>
 <td>US 07.01.01</td>
 <td>As a rider, I want to specify a start and end geo locations on a map for a request.</td>
-<td></td>
+<td>When posting a ride request, the rider will be able to select the starting point and destination in the map on the main interface. The starting point and destination will be kept on the map until the order is completed.</td>
 <td>5</td>
 <td>Medium</td>
 <td>Unfinished</td>
@@ -287,7 +287,7 @@
 <tr>
 <td>US 07.02.01</td>
 <td>As a driver, I want to view start and end geo locations on a map for a request.</td>
-<td></td>
+<td>After the driver accepts an order, the location of the start and destination of the rider and the route will be displayed on the map. The driver can check it on the main interface.</td>
 <td>5</td>
 <td>Medium</td>
 <td>Unfinished</td>
