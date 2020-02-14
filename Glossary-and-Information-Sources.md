@@ -1,4 +1,4 @@
-Glossary:
+### Glossary:
 
 -User: The group of people who are using this app, including two modes: Rider and Driver.
 
@@ -56,6 +56,6 @@ end, price and riderId.
 
 
 
-Information Sources:
+### Information Sources:
 
 -We haven’t use any sources yet.
