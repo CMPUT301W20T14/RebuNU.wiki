@@ -1,4 +1,5 @@
 **Glossary:
+
 **User**: The group of people who are using this app, including two modes: Rider and Driver.
 
 **Driver**: A type of User. Drivers could browse and accept Requests from Riders. The Location of Drives is provided to Rider.
