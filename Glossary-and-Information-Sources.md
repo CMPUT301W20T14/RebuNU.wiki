@@ -1,4 +1,4 @@
-**Glossary:
+### Glossary:
 
 **User**: The group of people who are using this app, including two modes: Rider and Driver.
 
