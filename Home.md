@@ -3,3 +3,4 @@
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T14/RebuNU/wiki/UML-Class-Diagram)
 * [Product Backlog](https://github.com/CMPUT301W20T14/RebuNU/wiki/Backlog)
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T14/RebuNU/wiki/Glossary-and-Information-Sources)
+* [User Interface Mockup](https://github.com/CMPUT301W20T14/RebuNU/wiki/User-Interface-Mockup)
