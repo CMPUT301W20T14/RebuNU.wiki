@@ -294,3 +294,36 @@
 </tr>
 </tbody>
 </table>
+
+## Payment
+
+<table class="table table-striped table-bordered">
+<thead>
+<tr>
+<th>ID</th>
+<th>User Needs</th>
+<th>Rationale</th>
+<th>Story Points</th>
+<th>Risk Level</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>US 08.01.01</td>
+<td>As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them.</td>
+<td>After arriving at the destination, the driver can generate a QR code for the rider to scan according to the amount needed to be paid.</td>
+<td>8</td>
+<td>High</td>
+<td>Unfinished</td>
+</tr>
+<tr>
+<td>US US 08.02.01</td>
+<td>As a driver I want to scan my rider's QR-Bucks to get paid!</td>
+<td>Rider pays by scanning the QR code on the driver's mobile phone after arriving destination.</td>
+<td>5</td>
+<td>Medium</td>
+<td>Unfinished</td>
+</tr>
+</tbody>
+</table>
