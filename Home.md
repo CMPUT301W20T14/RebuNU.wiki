@@ -1,6 +1,6 @@
 # Welcome to the RebuNU wiki!
 ## Project Part 2 Deliverables
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T14/RebuNU/wiki/UML-Class-Diagram)
-* [Product Backlog](https://github.com/CMPUT301W20T14/RebuNU/wiki/Backlog)
+* [Product Backlog](https://github.com/CMPUT301W20T14/RebuNU/wiki/Product-Backlog)
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T14/RebuNU/wiki/Glossary-and-Information-Sources)
 * [User Interface Mockup](https://github.com/CMPUT301W20T14/RebuNU/wiki/User-Interface-Mockup)
