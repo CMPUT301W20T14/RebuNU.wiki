@@ -63,4 +63,4 @@ end, price and riderId.
 
 
 ### Competitive Applications:
-* Uber [Android](https://play.google.com/store/apps/details?id=com.ubercab&hl=en_CA) | [IOS](https://apps.apple.com/ca/app/uber/id368677368)
+* Uber [Android](https://www.uber.com/ca/en/)
