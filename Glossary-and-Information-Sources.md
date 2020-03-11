@@ -59,3 +59,8 @@ end, price and riderId.
 ### Information Sources:
 
 - We haven’t use any sources yet.
+
+
+
+### Competitive Applications:
+- **[Uber]**(https://www.uber.com/ca/en/)
