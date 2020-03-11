@@ -64,3 +64,4 @@ end, price and riderId.
 
 ### Competitive Applications:
 * [Uber](https://www.uber.com/ca/en/)
+* [Didi](https://www.didiglobal.com/)
