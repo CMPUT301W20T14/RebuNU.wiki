@@ -9,15 +9,19 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 
 ### [Requests](#Requests)
 
-### Status
+### [Status](#Status)
 
-### Accepting
+### [User profile](#Profile)
 
-### Offline behavior
+### [Searching](#Searching)
 
-### Location
+### [Accepting](#Accepting)
 
-### Payment
+### [Offline behavior](#Offline)
+
+### [Location](#Location)
+
+### [Payment](#Payment)
 
 ## <span id = "Requests">Requests</span>
 
@@ -116,7 +120,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 </tbody>
 </table>
 
-## Status
+## <span id = "Status">Status</span>
 
 <table class="table table-striped table-bordered">
 <thead>
@@ -141,7 +145,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 </tbody>
 </table>
 
-## User profile
+## <span id = "Profile">User profile</span>
 
 <table class="table table-striped table-bordered">
 <thead>
@@ -182,7 +186,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 </tbody>
 </table>
 
-## Searching
+## <span id = "Searching">Searching</span>
 
 <table class="table table-striped table-bordered">
 <thead>
@@ -207,7 +211,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 </tbody>
 </table>
 
-## Accepting
+## <span id = "Accepting">Accepting</span>
 
 <table class="table table-striped table-bordered">
 <thead>
@@ -248,7 +252,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 </tbody>
 </table>
 
-## Offline behavior
+## <span id = "Offline">Offline behavior</span>
 
 <table class="table table-striped table-bordered">
 <thead>
@@ -281,7 +285,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 </tbody>
 </table>
 
-## Location
+## <span id = "Location">Location</span>
 
 <table class="table table-striped table-bordered">
 <thead>
@@ -314,7 +318,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 </tbody>
 </table>
 
-## Payment
+## <span id = "Payment">Payment</span>
 
 <table class="table table-striped table-bordered">
 <thead>
