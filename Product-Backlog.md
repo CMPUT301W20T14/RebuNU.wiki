@@ -17,7 +17,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 
 ### 5. [Accepting](#Accepting)
 
-### 6. [Offline behavior](#Offline)
+### 6. [Offline behavior](#Offline-behavior)
 
 ### 7. [Location](#Location)
 
@@ -252,7 +252,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 </tbody>
 </table>
 
-## <span id = "Offline">Offline behavior</span>
+## <span id = "Offline-behavior">Offline behavior</span>
 
 <table class="table table-striped table-bordered">
 <thead>
