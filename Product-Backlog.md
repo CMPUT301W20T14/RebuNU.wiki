@@ -11,7 +11,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 
 ### 2. [Status](#Status)
 
-### 3. [User profile](#Profile)
+### 3. [User profile](#User profile)
 
 ### 4. [Searching](#Searching)
 
@@ -145,7 +145,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 </tbody>
 </table>
 
-## <span id = "Profile">User profile</span>
+## <span id = "User profile">User profile</span>
 
 <table class="table table-striped table-bordered">
 <thead>
