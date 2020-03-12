@@ -43,7 +43,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>Riders can post a ride request on the main interface, and origin and destination are required in the pop-up window.</td>
 <td>5</td>
 <td>Low</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>US 01.02.01</td>
@@ -51,7 +51,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>After the ride request is successfully posted, the rider can see the current request in the order interface. If the current order exists, the current order is already open. At the same time, in the main interface, the rider can also see a icon on current position.</td>
 <td>3</td>
 <td>Low</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>US 01.03.01</td>
@@ -59,7 +59,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>After an order is successfully accepted by driver, the status of the order will change, and the rider will receive a notification of the order acceptance in the notification bar.</td>
 <td>5</td>
 <td>Medium</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>US 01.04.01</td>
@@ -67,7 +67,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>Riders can click current request in the order interface to see the order information, and ride can cancel this request in the order information window.</td>
 <td>3</td>
 <td>Low</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>US 01.05.01</td>
@@ -83,7 +83,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>After the rider fills in the origin / destination in the requests window, the system will automatically calculate the distance between the two locations and provide a fair fare price.</td>
 <td>5</td>
 <td>Medium</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>US 01.07.01</td>
@@ -99,7 +99,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>Rider can click current request in the order interface to see the order information, and rides can cancel this request in the order information window.</td>
 <td>3</td>
 <td>Low</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>US 1.10.01</td>
@@ -140,7 +140,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>After the ride request is successfully posted, the rider can see the current request in the order interface. Therefore, the rider can know the status of the current order.</td>
 <td>5</td>
 <td>Medium</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 </tbody>
 </table>
@@ -206,7 +206,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>When searching for the currently opened requests, the driver will perform a circular range search with the driver's position as the center.</td>
 <td>8</td>
 <td>High</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 </tbody>
 </table>
@@ -239,7 +239,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>The driver can click the refresh icon on the main interface to get the current active requests.</td>
 <td>3</td>
 <td>Low</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>US 05.03.01</td>
@@ -247,7 +247,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>After an order is successfully accepted by driver, the status of the order will change, and the driver will receive a notification of the order acceptance in the notification bar.</td>
 <td>5</td>
 <td>Medium</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 </tbody>
 </table>
@@ -305,7 +305,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>When posting a ride request, the rider will be able to select the starting point and destination in the map on the main interface. The starting point and destination will be kept on the map until the order is completed.</td>
 <td>5</td>
 <td>Medium</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>US 07.02.01</td>
@@ -313,7 +313,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>After the driver accepts an order, the location of the start and destination of the rider and the route will be displayed on the map. The driver can check it on the main interface.</td>
 <td>5</td>
 <td>Medium</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 </tbody>
 </table>
@@ -338,7 +338,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>After arriving at the destination, the driver can generate a QR code for the rider to scan according to the amount needed to be paid.</td>
 <td>8</td>
 <td>High</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>US US 08.02.01</td>
@@ -346,7 +346,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>Rider pays by scanning the QR code on the driver's mobile phone after arriving destination.</td>
 <td>5</td>
 <td>Medium</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 </tbody>
 </table>
