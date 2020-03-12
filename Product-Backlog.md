@@ -6,8 +6,8 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 [Progress tracking](https://github.com/CMPUT301W20T14/RebuNU/wiki/UML-Class-Diagram)
 
 ## Overview
-<span id = "anchor">锚点</span>
-## [Requests](#anchor)
+[Requests](#Requests)
+## <span id = "Requests">Requests</span>
 
 <table class="table table-striped table-bordered">
 <thead>
