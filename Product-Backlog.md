@@ -3,25 +3,25 @@ Here is our Backlog, you can find our task description below.
 Stroy point uses Fibonacci numbers to count, and the risks are divided into three levels: high, medium, and low.
 
 * You can follow our progress here: 
-[Progress tracking](https://github.com/CMPUT301W20T14/RebuNU/wiki/UML-Class-Diagram)
+[Progress tracking](https://github.com/CMPUT301W20T14/RebuNU/projects/1)
 
 ## Overview
 
-### 1.[Requests](#Requests)
+### 1. [Requests](#Requests)
 
-### 2.[Status](#Status)
+### 2. [Status](#Status)
 
-### 3.[User profile](#Profile)
+### 3. [User profile](#Profile)
 
-### 4.[Searching](#Searching)
+### 4. [Searching](#Searching)
 
-### 5.[Accepting](#Accepting)
+### 5. [Accepting](#Accepting)
 
-### 6.[Offline behavior](#Offline)
+### 6. [Offline behavior](#Offline)
 
-### 7.[Location](#Location)
+### 7. [Location](#Location)
 
-### 8.[Payment](#Payment)
+### 8. [Payment](#Payment)
 
 ## <span id = "Requests">Requests</span>
 
