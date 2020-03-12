@@ -7,21 +7,21 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 
 ## Overview
 
-### [Requests](#Requests)
+### 1.[Requests](#Requests)
 
-### [Status](#Status)
+### 2.[Status](#Status)
 
-### [User profile](#Profile)
+### 3.[User profile](#Profile)
 
-### [Searching](#Searching)
+### 4.[Searching](#Searching)
 
-### [Accepting](#Accepting)
+### 5.[Accepting](#Accepting)
 
-### [Offline behavior](#Offline)
+### 6.[Offline behavior](#Offline)
 
-### [Location](#Location)
+### 7.[Location](#Location)
 
-### [Payment](#Payment)
+### 8.[Payment](#Payment)
 
 ## <span id = "Requests">Requests</span>
 
