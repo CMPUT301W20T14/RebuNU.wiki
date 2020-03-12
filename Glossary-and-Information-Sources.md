@@ -71,10 +71,9 @@ end, price and riderId.
 
 ### License
             Apache License
-                           Version 2.0, January 2004
-                        http://www.apache.org/licenses/
-
-                       Copyright (c) 2020 CMPUT301W20T04
+            Version 2.0, January 2004
+            http://www.apache.org/licenses/
+            Copyright (C) 2020 CMPUT301W20T14
 
    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 
