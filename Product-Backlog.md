@@ -1,5 +1,9 @@
-## Track
-* [Progress tracking](https://github.com/CMPUT301W20T14/RebuNU/wiki/UML-Class-Diagram)
+Here is our Backlog, you can find our task description below.
+Stroy point uses Fibonacci numbers to count, and the risks are divided into three levels: high, medium, and low.
+
+* You can follow our progress here: [Progress tracking](https://github.com/CMPUT301W20T14/RebuNU/wiki/UML-Class-Diagram)
+## Overview
+
 ## Requests
 
 <table class="table table-striped table-bordered">
