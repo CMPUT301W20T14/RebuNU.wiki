@@ -12,12 +12,12 @@
 <td><img src="https://avatars0.githubusercontent.com/u/43100646?s=400&v=4" width="200"></td>
 </tr>
 <tr>
-<td>Zijian Gong</td>
-<td>Zihao Huang</td>
-<td>Bofeng Chen</td>
-<td>Lefan Wang</td>
-<td>Shanye Xue</td>
-<td>zxi3</td>
+<td>[Zijian Gong](https://github.com/AcidCannon)</td>
+<td>[Zihao Huang](https://github.com/Felix-Huang11)</td>
+<td>[Bofeng Chen](https://github.com/aredpig)</td>
+<td>[Lefan Wang](https://github.com/LefanW)</td>
+<td>[Shanye Xue](https://github.com/ShanyeXue)</td>
+<td>[zxi3](https://github.com/karen-ualberta)</td>
 </tr>
 <tr>
 </table>
