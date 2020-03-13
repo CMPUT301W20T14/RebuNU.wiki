@@ -23,4 +23,4 @@
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T14/RebuNU/wiki/Glossary-and-Information-Sources)
 * [User Interface Mockup](https://github.com/CMPUT301W20T14/RebuNU/wiki/User-Interface-Mockup)
 * [Half-way Demo Video](https://github.com/CMPUT301W20T14/RebuNU/wiki/Half-way-Demo-Video)
-<iframe width="815" height="721" src="https://www.youtube.com/embed/SWHgEkmm0Uc" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![Half-way](https://www.youtube.com/embed/SWHgEkmm0Uc/0.jpg)](https://www.youtube.com/embed/SWHgEkmm0Uc)
