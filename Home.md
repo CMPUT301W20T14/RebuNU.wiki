@@ -1,7 +1,6 @@
 # Welcome to the RebuNU wiki!
 RebuNU is a recursive acronym for "RebuNU's Not Uber"
 
-
 ## Team Members
 
 |<img src="https://avatars2.githubusercontent.com/u/43874423?s=400&v=4" width="200">|<img src="https://avatars1.githubusercontent.com/u/54449911?s=400&v=4" width="200">|<img src="https://avatars1.githubusercontent.com/u/54449911?s=400&v=4" width="200">|<img src="https://avatars3.githubusercontent.com/u/43128495?s=400&v=4" width="200">|<img src="https://avatars3.githubusercontent.com/u/49002941?s=400&v=4" width="200">|<img src="https://avatars0.githubusercontent.com/u/43100646?s=400&v=4" width="200">|
@@ -9,9 +8,12 @@ RebuNU is a recursive acronym for "RebuNU's Not Uber"
 |[Zijian Xi](https://github.com/AcidCannon)|[Zihao Huang](https://github.com/Felix-Huang11)|[Bofeng Chen](https://github.com/aredpig)</td>|[Lefan Wang](https://github.com/LefanW)|[Shanye Xue](https://github.com/ShanyeXue)|[Jieying](https://github.com/karen-ualberta)|
 |zxi3|zhuang10|bofeng|lefan1|shanye|jieying|
 
-* [Project Problem Description](https://github.com/CMPUT301W20T14/RebuNU/wiki/Project-Problem-Description)
+## Project Webpage
+* [A Fancy One (Developing in progress)](https://cmput301w20t14.github.io/RebuNU/index.html)  
+* [Javadocs](https://cmput301w20t14.github.io/Javadocs/index.html)
 
-
+## Project Problem Description
+* [Click here](https://github.com/CMPUT301W20T14/RebuNU/wiki/Project-Problem-Description)
 
 ## Project Part 2 Deliverables
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T14/RebuNU/wiki/UML-Class-Diagram)
