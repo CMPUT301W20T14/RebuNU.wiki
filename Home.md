@@ -13,11 +13,17 @@
 </tr>
 <tr>
 <td>[Zijian Gong](https://github.com/AcidCannon)</td>
+
 <td>[Zihao Huang](https://github.com/Felix-Huang11)</td>
+
 <td>[Bofeng Chen](https://github.com/aredpig)</td>
+
 <td>[Lefan Wang](https://github.com/LefanW)</td>
+
 <td>[Shanye Xue](https://github.com/ShanyeXue)</td>
+
 <td>[zxi3](https://github.com/karen-ualberta)</td>
+
 </tr>
 <tr>
 </table>
