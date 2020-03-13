@@ -26,7 +26,7 @@
 <td>[zxi3](https://github.com/karen-ualberta)</td>
 
 </tr>
-<tr>
+
 </table>
 
 
