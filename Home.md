@@ -16,4 +16,4 @@
 * [Product Backlog](https://github.com/CMPUT301W20T14/RebuNU/wiki/Product-Backlog)
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T14/RebuNU/wiki/Glossary-and-Information-Sources)
 * [User Interface Mockup](https://github.com/CMPUT301W20T14/RebuNU/wiki/User-Interface-Mockup)
-* [Half-way Demo video]
+* [Half-way Demo Video](https://github.com/CMPUT301W20T14/RebuNU/wiki/Half-way-Demo-Video)
