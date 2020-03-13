@@ -21,7 +21,7 @@
 <td>[zxi3](https://github.com/karen-ualberta)</td>
 </tr>
 </table>
-[test]:https://github.com/AcidCannon
+[test]:https://github.com/AcidCannon "Zijian Xi"
 
 
 ## Project Part 2 Deliverables
