@@ -2,7 +2,7 @@
 
 
 ## Team Members
-[Zijian Gong](https://github.com/AcidCannon)
+
 <table>
 <tr>
 <td><img src="https://avatars2.githubusercontent.com/u/43874423?s=400&v=4" width="200"></td>
@@ -13,7 +13,7 @@
 <td><img src="https://avatars0.githubusercontent.com/u/43100646?s=400&v=4" width="200"></td>
 </tr>
 <tr>
-<td>[Zijian Gong](https://github.com/AcidCannon)</td>
+<td>[Zijian Xi](https://github.com/AcidCannon)</td>
 
 <td>[Zihao Huang](https://github.com/Felix-Huang11)</td>
 
