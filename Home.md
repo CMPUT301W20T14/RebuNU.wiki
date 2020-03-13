@@ -1,4 +1,5 @@
 # Welcome to the RebuNU wiki!
+RebuNU is a recursive acronym for "RebuNU's Not Uber"
 
 
 ## Team Members
