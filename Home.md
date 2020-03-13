@@ -24,4 +24,4 @@
 * [User Interface Mockup](https://github.com/CMPUT301W20T14/RebuNU/wiki/User-Interface-Mockup)
 * [Half-way Demo Video](https://github.com/CMPUT301W20T14/RebuNU/wiki/Half-way-Demo-Video)
 
-[![Half-way](https://img.youtube.com/vi/SWHgEkmm0Uc/0.jpg)](https://www.youtube.com/embed/SWHgEkmm0Uc)
+//[![Half-way](https://img.youtube.com/vi/SWHgEkmm0Uc/0.jpg)](https://www.youtube.com/embed/SWHgEkmm0Uc)
