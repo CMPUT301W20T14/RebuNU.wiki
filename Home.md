@@ -3,25 +3,11 @@
 
 ## Team Members
 
-<table>
-<tr>
-<td><img src="https://avatars2.githubusercontent.com/u/43874423?s=400&v=4" width="200"></td>
-<td><img src="https://avatars1.githubusercontent.com/u/54449911?s=400&v=4" width="200"></td>
-<td><img src="https://avatars1.githubusercontent.com/u/54449911?s=400&v=4" width="200"></td>
-<td><img src="https://avatars3.githubusercontent.com/u/43128495?s=400&v=4" width="200"></td>
-<td><img src="https://avatars3.githubusercontent.com/u/49002941?s=400&v=4" width="200"></td>
-<td><img src="https://avatars0.githubusercontent.com/u/43100646?s=400&v=4" width="200"></td>
-</tr>
-<tr>
-<td>[Zijian Xi][test]</td>
-<td>[Zihao Huang](https://github.com/Felix-Huang11)</td>
-<td>[Bofeng Chen](https://github.com/aredpig)</td>
-<td>[Lefan Wang](https://github.com/LefanW)</td>
-<td>[Shanye Xue](https://github.com/ShanyeXue)</td>
-<td>[zxi3](https://github.com/karen-ualberta)</td>
-</tr>
-</table>
-[test]:https://github.com/AcidCannon "Zijian Xi"
+|<img src="https://avatars2.githubusercontent.com/u/43874423?s=400&v=4" width="200">|<img src="https://avatars1.githubusercontent.com/u/54449911?s=400&v=4" width="200">|<img src="https://avatars1.githubusercontent.com/u/54449911?s=400&v=4" width="200">|<img src="https://avatars3.githubusercontent.com/u/43128495?s=400&v=4" width="200">|<img src="https://avatars3.githubusercontent.com/u/49002941?s=400&v=4" width="200">|<img src="https://avatars0.githubusercontent.com/u/43100646?s=400&v=4" width="200">|
+|:---:|:---:|:---:|:---:|:---:|:---:|
+|[Zijian Xi](https://github.com/AcidCannon)|[Zihao Huang](https://github.com/Felix-Huang11)|[Bofeng Chen](https://github.com/aredpig)</td>|[Lefan Wang](https://github.com/LefanW)|[Shanye Xue](https://github.com/ShanyeXue)|[Jieying](https://github.com/karen-ualberta)|
+|zxi3|zhuang10|bofeng|lefan1|shanye|jieying|
+
 
 
 ## Project Part 2 Deliverables
