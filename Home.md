@@ -13,7 +13,7 @@
 <td><img src="https://avatars0.githubusercontent.com/u/43100646?s=400&v=4" width="200"></td>
 </tr>
 <tr>
-<td>[Zijian Xi](https://github.com/AcidCannon)</td>
+<td>[Zijian Xi][test]</td>
 <td>[Zihao Huang](https://github.com/Felix-Huang11)</td>
 <td>[Bofeng Chen](https://github.com/aredpig)</td>
 <td>[Lefan Wang](https://github.com/LefanW)</td>
@@ -21,6 +21,7 @@
 <td>[zxi3](https://github.com/karen-ualberta)</td>
 </tr>
 </table>
+[test]:https://github.com/AcidCannon
 
 
 ## Project Part 2 Deliverables
