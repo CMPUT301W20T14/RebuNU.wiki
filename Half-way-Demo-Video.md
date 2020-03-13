@@ -1,1 +1,1 @@
-<video src="DEMO-halfway.mp4" width="320" height="200" controls preload></video>
+[Video](https://www.youtube.com/watch?v=SWHgEkmm0Uc&feature=youtu.be)
