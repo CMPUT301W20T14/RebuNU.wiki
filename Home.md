@@ -9,6 +9,8 @@ RebuNU is a recursive acronym for "RebuNU's Not Uber"
 |[Zijian Xi](https://github.com/AcidCannon)|[Zihao Huang](https://github.com/Felix-Huang11)|[Bofeng Chen](https://github.com/aredpig)</td>|[Lefan Wang](https://github.com/LefanW)|[Shanye Xue](https://github.com/ShanyeXue)|[Jieying](https://github.com/karen-ualberta)|
 |zxi3|zhuang10|bofeng|lefan1|shanye|jieying|
 
+[Project Problem Description](https://github.com/CMPUT301W20T14/RebuNU/wiki/Project-Problem-Description)
+
 
 
 ## Project Part 2 Deliverables
