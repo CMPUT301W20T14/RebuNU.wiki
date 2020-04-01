@@ -30,3 +30,12 @@ RebuNU is a recursive acronym for "RebuNU's Not Uber"
 * [Javadocs](https://cmput301w20t14.github.io/Javadocs/index.html)
 * [Half-way Demo Video](https://github.com/CMPUT301W20T14/RebuNU/wiki/Half-way-Demo-Video)
 
+
+## Project Part 4 Deliverables
+* [Object-Oriented Analysis](https://github.com/CMPUT301W20T14/RebuNU/wiki/UML-Class-Diagram)
+* [Product Backlog](https://github.com/CMPUT301W20T14/RebuNU/wiki/Product-Backlog)
+* [Glossary and Information Sources](https://github.com/CMPUT301W20T14/RebuNU/wiki/Glossary-and-Information-Sources)
+* [User Interface Mockup](https://github.com/CMPUT301W20T14/RebuNU/wiki/User-Interface-Mockup)
+* [Javadocs](https://cmput301w20t14.github.io/Javadocs/index.html)
+
+
