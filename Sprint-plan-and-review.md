@@ -161,6 +161,8 @@ Work Distribution:
 
 bofeng - [Wiki]Product Backlog
 
+bofeng - [Video]Demo Video and Preview Video
+
 bofeng - [Test]  APP overall function Debug /Test
 
 shanye - [Wiki]Glossary and Information Sources
