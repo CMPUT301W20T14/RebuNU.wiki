@@ -38,4 +38,4 @@ RebuNU is a recursive acronym for "RebuNU's Not Uber"
 * [User Interface Mockup](https://github.com/CMPUT301W20T14/RebuNU/wiki/User-Interface-Mockup)
 * [Javadocs](https://cmput301w20t14.github.io/Javadocs/index.html)
 * [Sprint plan and review](https://github.com/CMPUT301W20T14/RebuNU/wiki/Sprint-plan-and-review)
-
+* [Final Checkpoint](https://www.youtube.com/watch?v=Iyqdcqxamx4)
