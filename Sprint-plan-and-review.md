@@ -3,23 +3,23 @@
 
 Feb 20th: Planning to start work. Assign individual work.
 
-Feb 27rd: Weekly meeting after lab.
+Feb 27th: Weekly meeting after lab.
 
-Mar 5st: Weekly meeting after lab.
+Mar 5th: Weekly meeting after lab.
 
-Mar 12th: Finish project part 3 ,test codes and debug.
+Mar 12th: Finish project part 3, test codes and debug.
 
 Mar 19th: Demo part 3 to TA. Assign individual work for part 4.
 
 Mar 26th: Final sprint and debug.
 
-**Feb** **20****th****:**
+**Feb 20th:**
 
 Tasks:
 
 (1)Planning to start work
 
-(2) Assign individual work in coding part.
+(2) Assign individual work in the coding part.
 
 Work Distribution:
 
@@ -43,7 +43,7 @@ jieying - [Wiki]User interface mockup
 
 jieying - [Code]UI/Layout (1/ 4)
 
-**Feb 2****7****rd:** **Weekly meeting after lab.**
+**Feb 27th: Weekly meeting after lab.**
 
 Tasks:
 
@@ -65,7 +65,7 @@ zihao - [Code]Database and Record
 
 jieying - [Code]UI/Layout (2/ 4)
 
-**Mar** **5****st:** **Weekly meeting after lab.**
+**Mar 5th: Weekly meeting after lab.**
 
 Tasks:
 
@@ -89,7 +89,7 @@ zihao - [Code]Database Debug, Record, DriverActivity, RiderActivity and Order
 
 jieying - [Code]UI/Layout (3/ 4)
 
-**Mar** **12****th:** **Finish project part 3 ,test codes and debug.**
+**Mar 12th: Finish project part 3, test codes and debug.**
 
 Tasks:
 
@@ -123,7 +123,7 @@ jieying - [Wiki]User interface mockup
 
 jieying - [Code]UI/Layout (4/ 4)
 
-**Mar 1****9****th:** **Demo part 3 to TA. Assign individual work for part 4.**
+**Mar 19th: Demo part 3 to TA. Assign individual work for part 4.**
 
 Tasks:
 
