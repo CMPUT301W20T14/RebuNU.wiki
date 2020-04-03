@@ -75,7 +75,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>After the driver accepts the order, the driver's email and phone number will appear in the order information. Riders can contact by mail or phone by clicking the corresponding information.</td>
 <td>8</td>
 <td>High</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>US 01.06.01</td>
@@ -91,7 +91,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>After an order is completed, the status of the order will change to completed. Riders can click the payment button after confirming the order completion in the order interface.</td>
 <td>5</td>
 <td>Medium</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>US 01.08.01</td>
@@ -107,7 +107,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>In the order information window, rider can get the driver's profile by clicking the driver's avatar, and the driver's rating will be recorded in the profile.</td>
 <td>8</td>
 <td>High</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>US 1.11.01</td>
@@ -115,7 +115,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>After completing the order payment, an evaluation window will pop up, and riders can thumbs up or thumbs down this service in the evaluation window.</td>
 <td>8</td>
 <td>Medium</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 </tbody>
 </table>
@@ -165,7 +165,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>When the user edits the profile, the system will check whether the currently entered username and phone number already exist in the database. If it already exists, the user will be advised to use another username and phone number.</td>
 <td>3</td>
 <td>Medium</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>US 03.02.01</td>
@@ -173,7 +173,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>Users can click on their avatar to enter the user profile. In the profile interface, the user can edit and change the user information.</td>
 <td>3</td>
 <td>Low</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>US 03.03.01</td>
@@ -181,7 +181,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>When a user posts something, the user's personal information will be called from the database. Users can view this information in the corresponding interface.</td>
 <td>5</td>
 <td>High</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 </tbody>
 </table>
@@ -231,7 +231,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>Drivers can accept requests by clicking the rider icon in the main interface. After sending the passenger to the destination, the driver needs to click to complete the order, and the money will be automatically received after the user pays.</td>
 <td>5</td>
 <td>Medium</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>US 05.02.01</td>
@@ -272,7 +272,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>After the order is accepted, the order status will change. This change will be stored in the database. Therefore, when offline, the driver can still view the currently accepted orders in the order interface.</td>
 <td>5</td>
 <td>Medium</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>US 06.02.01</td>
@@ -280,7 +280,7 @@ Stroy point uses Fibonacci numbers to count, and the risks are divided into thre
 <td>After the user posts a request, this information will be stored in the database. When the driver is offline, the current request in the main interface will be called in the database.</td>
 <td>8</td>
 <td>High</td>
-<td>Unfinished</td>
+<td>Done</td>
 </tr>
 </tbody>
 </table>
