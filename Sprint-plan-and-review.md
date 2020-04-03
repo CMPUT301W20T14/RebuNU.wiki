@@ -23,25 +23,25 @@ Tasks:
 
 Work Distribution:
 
-bofeng - [Wiki]Product Backlog
+Bofeng - [Wiki]Product Backlog
 
-bofeng - [Code]  QR generation
+Bofeng - [Code]  QR generation
 
-shanye - [Wiki]Glossary and Information Sources
+Shanye - [Wiki]Glossary and Information Sources
 
-shanye - [code]LoginActivity
+Shanye - [Code]LoginActivity
 
-lefan, zijian, zihao - [Wiki]Object-Oriented Analysis
+Lefan, Zijian, Zihao - [Wiki]Object-Oriented Analysis
 
-lefan - [Code]Request
+Lefan - [Code]Request
 
-zijian - [Code] Profile
+Zijian - [Code] Profile
 
-zihao - [Code]Database
+Zihao - [Code]Database
 
-jieying - [Wiki]User interface mockup
+Jieying - [Wiki]User interface mockup
 
-jieying - [Code]UI/Layout (1/ 4)
+Jieying - [Code]UI/Layout (1/ 4)
 
 **Feb 27th: Weekly meeting after lab.**
 
@@ -53,17 +53,17 @@ Tasks:
 
 Work Distribution:
 
-bofeng - [Code]  QR generation and Order
+Bofeng - [Code]  QR generation and Order
 
-shanye - [code]LoginActivity and SignupActivity
+Shanye - [code]LoginActivity and SignupActivity
 
-lefan - [Code]Request and Location
+Lefan - [Code]Request and Location
 
-zijian - [Code] Profile and Rating
+Zijian - [Code] Profile and Rating
 
-zihao - [Code]Database and Record
+Zihao - [Code]Database and Record
 
-jieying - [Code]UI/Layout (2/ 4)
+Jieying - [Code]UI/Layout (2/ 4)
 
 **Mar 5th: Weekly meeting after lab.**
 
@@ -75,19 +75,19 @@ Tasks:
 
 Work Distribution:
 
-bofeng - [Code]  QR generation and QR Scan
+Bofeng - [Code]  QR generation and QR Scan
 
-shanye - [Wiki]Glossary and Information Sources
+Shanye - [Wiki]Glossary and Information Sources
 
-shanye - [code]LoginActivity and SignupActivity
+Shanye - [code]LoginActivity and SignupActivity
 
-lefan - [Code]Request and Location
+Lefan - [Code]Request and Location
 
-zijian - [Code]Login Debug, MainActivity, MapViewAdapter, DriverActivity, RiderActivity
+Zijian - [Code]Login Debug, MainActivity, MapViewAdapter, DriverActivity, RiderActivity
 
-zihao - [Code]Database Debug, Record, DriverActivity, RiderActivity and Order
+Zihao - [Code]Database Debug, Record, DriverActivity, RiderActivity and Order
 
-jieying - [Code]UI/Layout (3/ 4)
+Jieying - [Code]UI/Layout (3/ 4)
 
 **Mar 12th: Finish project part 3, test codes and debug.**
 
@@ -101,27 +101,27 @@ Tasks:
 
 Work Distribution:
 
-bofeng - [Wiki]Product Backlog
+Bofeng - [Wiki]Product Backlog
 
-bofeng - [Code]  QR generation Testcase and QR Scan Debug
+Bofeng - [Code]  QR generation Testcase and QR Scan Debug
 
-shanye - [Wiki]Glossary and Information Sources
+Shanye - [Wiki]Glossary and Information Sources
 
-shanye - [code]LoginActivity and SignupActivity Debug
+Shanye - [code]LoginActivity and SignupActivity Debug
 
-zijian, zihao - [Wiki]Object-Oriented Analysis
+Zijian, Zihao - [Wiki]Object-Oriented Analysis
 
-lefan - [Wiki] Half-way Demo Video
+Lefan - [Wiki] Half-way Demo Video
 
-lefan - [Code]Request and Location Test case / Debug
+Lefan - [Code]Request and Location Test case / Debug
 
-zijian, zihao - [Code]MainActivity, MapViewAdapter, Profile, Rating, DriverActivity, RiderActivity, Database, Record Test case / Debug
+Zijian, Zihao - [Code]MainActivity, MapViewAdapter, Profile, Rating, DriverActivity, RiderActivity, Database, Record Test case / Debug
 
-zijian, zihao – [Test Case] UI Test cases.
+Zijian, Zihao – [Test Case] UI Test cases.
 
-jieying - [Wiki]User interface mockup
+Jieying - [Wiki]User interface mockup
 
-jieying - [Code]UI/Layout (4/ 4)
+Jieying - [Code]UI/Layout (4/ 4)
 
 **Mar 19th: Demo part 3 to TA. Assign individual work for part 4.**
 
@@ -135,19 +135,19 @@ Tasks:
 
 Work Distribution:
 
-bofeng - [Code]Hamburger menu
+Bofeng - [Code]Hamburger menu
 
-shanye - [code]LoginActivity and SignupActivity
+Shanye - [code]LoginActivity and SignupActivity
 
-zijian, zihao - [Wiki]Object-Oriented Analysis
+Zijian, Zihao - [Wiki]Object-Oriented Analysis
 
-lefan - [Code]Request and Location
+Lefan - [Code]Request and Location
 
-zijian, zihao - [Code]OrderList, MainActivity, DriverActivity and RiderActivity Update, UserInformationActivity, Utility
+Zijian, Zihao - [Code]OrderList, MainActivity, DriverActivity and RiderActivity Update, UserInformationActivity, Utility
 
-jieying - [Wiki]User interface mockup
+Jieying - [Wiki]User interface mockup
 
-zijian, jieying - [Code]UI/Layout Debug and Optimization
+Zijian, Jieying - [Code]UI/Layout Debug and Optimization
 
 **Mar 26th:**
 
@@ -159,22 +159,22 @@ Tasks:
 
 Work Distribution:
 
-bofeng - [Wiki]Product Backlog
+Bofeng - [Wiki]Product Backlog
 
-bofeng - [Video]Demo Video and Preview Video
+Bofeng - [Video]Demo Video and Preview Video
 
-bofeng - [Test]  APP overall function Debug /Test
+Bofeng - [Test]  APP overall function Debug /Test
 
-shanye - [Wiki]Glossary and Information Sources
+Shanye - [Wiki]Glossary and Information Sources
 
-shanye - [Test]  APP overall function Debug /Test
+Shanye - [Test]  APP overall function Debug /Test
 
-zijian, zihao - [Wiki]Object-Oriented Analysis
+Zijian, Zihao - [Wiki]Object-Oriented Analysis
 
-lefan - [Test]  APP overall function Debug /Test
+Lefan - [Test]  APP overall function Debug /Test
 
-zijian, zihao - [Code]OrderList, MainActivity, DriverActivity and RiderActivity Update, UserInformationActivity, Utility Debug /Test
+Zijian, Zihao - [Code]OrderList, MainActivity, DriverActivity and RiderActivity Update, UserInformationActivity, Utility Debug /Test
 
-jieying - [Wiki]User interface mockup
+Jieying - [Wiki]User interface mockup
 
-zijian, jieying - [Code]UI/Layout Debug and Optimization
+Zijian, Jieying - [Code]UI/Layout Debug and Optimization
