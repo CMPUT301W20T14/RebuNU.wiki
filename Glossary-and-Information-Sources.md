@@ -59,7 +59,7 @@ end, price and riderId.
 ### Information Sources:
 
 * [GeoFireStore for Andriod](https://github.com/imperiumlabs/GeoFirestore-Android)
-
+* [ZXing ("Zebra Crossing") barcode scanning library for Java, Android](https://github.com/zxing/zxing)
 
 ### Competitive Applications:
 * [Uber](https://www.uber.com/ca/en/)
