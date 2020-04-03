@@ -4,4 +4,4 @@
 ![](https://user-images.githubusercontent.com/43100646/76653688-ce2a4880-652e-11ea-8104-903f8898126f.png)
 ![](https://user-images.githubusercontent.com/43100646/76653067-98389480-652d-11ea-86e6-aea179d89fb0.png)
 ## Part 4
-![](https://user-images.githubusercontent.com/46503767/78350490-895c6500-7562-11ea-9592-88994be790a2.png)
+![](https://user-images.githubusercontent.com/43100646/78385277-30e2a180-760e-11ea-85a8-fe4ec28009e5.png)
